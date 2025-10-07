@@ -75,7 +75,7 @@ Kelas : TI.24.A.5
 </form>
 ```
 
-![gambar](foto/3.png)
+![gambar](foto/2.png)
 
 ![gambar](foto/3.png)
 
